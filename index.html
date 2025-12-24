@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            border: 3px solid black;
+            height: 75vh;
+            width: 80vw;
+            text-align: center;
+        }
+        .bottle{
+            font-size: 40px;
+            color: teal;
+            align-items: center;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="bottle">Welcome!</div>
+        <div class="bot"><input type="text" placeholder="Enter your Name" id="you"></div><br>
+        <div class="dot"><input type="date" placeholder="Enter your age" id="age"></div><br>
+        <div><span id="pot"></span></div>
+        <div class="got"><button onclick="myfun()">Submit</button></div>
+    </div>
+    <script>
+        function myfun() 
+        {
+            let a = document.getElementById("you").value;
+            let b = document.getElementById("age").value;
+            if (a=="") {
+                alert("Name must be filled out");
+                return false;
+            }
+            else
+            document.write("Your data successfully submitted");
+        }
+    </script>
+</body>
+</html>
